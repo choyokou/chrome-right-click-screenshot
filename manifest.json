@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Right Click Screenshot",
+  "description": "Adds right-click actions for selecting a page area, saving it, or copying it as a PNG screenshot.",
+  "version": "1.1.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsLYPpMvzYC3kMQJbd4DF5a9pD4sqIyglf2k91JoqUDRRpn1LL7y1IdBxjdJqGfD6miwQXSuyQh+oRAxbALqnuSg+cjnoeOp0QffQgCmYbgHgin6atD874at7izx4OKxrK+qTmNXiMkWgQ5D3VLWxMMHeVDYs4ht1AxYtkwNr5sR7UW/nXE+w+i5Ivob/x89Szkw8Mdh/DXJwy38rluyUgdRfwMfvrr3W8sIl74DtuHX5IEEA3cub20yT4WC/i5cChymLxWbpjD2kYeLRfAPRN3wFH0dPlugOWX1J1SCFCGNzKcPPS/bY7tGoiEMnuCLpTnoV3yTfzsY0lQQ+5UuAWQIDAQAB",
+  "permissions": [
+    "activeTab",
+    "clipboardWrite",
+    "contextMenus",
+    "downloads",
+    "nativeMessaging",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
