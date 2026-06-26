@@ -18,10 +18,10 @@ chrome://extensions/
 
 2. Turn on Developer mode.
 3. Click Load unpacked.
-4. Select this folder:
+4. Select the cloned repository folder:
 
 ```text
-C:\Users\choyokou\Documents\Codex\2026-06-24\bang\outputs\chrome-right-click-screenshot
+chrome-right-click-screenshot
 ```
 
 ## Install exact local saving
@@ -34,8 +34,8 @@ C:\Users\choyokou\Pictures\Screenshots
 
 run this PowerShell script once:
 
-```text
-C:\Users\choyokou\Documents\Codex\2026-06-24\bang\outputs\chrome-right-click-screenshot\native-host\install.ps1
+```powershell
+powershell -ExecutionPolicy Bypass -File .\native-host\install.ps1
 ```
 
 After installing, reload the extension in `chrome://extensions/`.
